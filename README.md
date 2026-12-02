@@ -1,4 +1,4 @@
-# Dashboard · Consumo de energia (Grupo 9 · Projeto 2)
+# Dashboard · Consumo de energia 
 
 Streamlit + Plotly. Dados: `data/consumo_energia.csv` (48.000 faturas, jan/2024–dez/2025).
 
